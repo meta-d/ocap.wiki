@@ -7,6 +7,6 @@ Welcome to **ocap** wiki page.
 
 ## For Metad OCAP developers
 
-* [Development](./Development.md)
+* [Development](Development)
 * [Theming](Theming)
-* [Testing](./Testing.md)
+* [Testing](Testing)

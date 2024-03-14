@@ -1,10 +1,12 @@
-- [Home](./Home.md)
+- [Home](Home)
 
 # Development
 
+- Clone repo `git clone https://github.com/meta-d/ocap.git`
+- Change directory `cd ocap`
+
 ## With Docker Compose
 
-- Clone repo.
 - Make sure you have Docker Compose [installed locally](https://docs.docker.com/compose/install).
 - Copy `.env.compose` file into `.env` file in the root of mono-repo (the file contains default env variables definitions).
 - Run `docker-compose -f docker-compose.demo.yml up`, if you want to run the platform using our prebuild Docker images. _(Note: it uses latest images pre-build automatically from head of `develop` branch using GitHub CI/CD.)_
@@ -18,7 +20,7 @@
 
 ## Manually
 
-### Required
+If you want to run the platform manually, you can follow the steps below.
 
 - Install [NodeJs](https://nodejs.org/en/download) LTS version or later, e.g. 18.x.
 - Install [Yarn](https://github.com/yarnpkg/yarn) (if you don't have it) with `npm i -g yarn`.

@@ -1,3 +1,5 @@
+- [Home](Home)
+
 # What is theming?
 Angular Material's theming system lets you customize base, color, typography, and density styles for components in your application. The theming system is based on Google's [Material Design](https://material.io/design/material-theming/overview.html) specification.
 
