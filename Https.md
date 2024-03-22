@@ -33,6 +33,10 @@ Mounting SSH certificate as Volumes.
 +     - ./.volumes/webapp/:/webapp/
 ```
 
+- nginx `-c /webapp/conf/nginx.conf` param will use the custom configuration file.
+- The `443` port is added to the container to listen for HTTPS requests.
+- mount the `.volumes/webapp/` folder which include the ssl certificate and nginx conf file to the `/webapp/` directory in the container.
+
 The `.volumes/webapp/` folder structure should look like this:
 
 ```
@@ -107,6 +111,8 @@ Change the API base url to use `https` and domain in the `.env` file.
 ```bash
 API_BASE_URL=https://demo.com
 ```
+
+Startup the cluster with the new configuration.
 
 ## In Kubernetes cluster
 

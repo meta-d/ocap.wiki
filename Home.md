@@ -11,3 +11,4 @@ Welcome to **ocap** wiki page.
 * [Theming](Theming)
 * [Https](Https)
 * [SSO](SSO)
+* [Permissions](Permissions)

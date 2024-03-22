@@ -10,5 +10,12 @@ Angular Material's theming APIs are built with [Sass](https://sass-lang.com/). T
 
 You can use Angular Material without Sass by using a pre-built theme, described in [Using a pre-built theme](https://material.angular.io/guide/theming#using-a-pre-built-theme) below. However, using the library's Sass API directly gives you the most control over the styles in your application.
 
+# Variables
+
+| Variable | Description |
+| --- | --- |
+| `ngm-color-primary` | The primary color of your application. |
+
+# References
 
 - [Building a color scheme - [web.dev]](https://web.dev/articles/building/a-color-scheme)
